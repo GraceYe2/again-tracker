@@ -1,6 +1,6 @@
 # import the main window object (mw) from aqt
 from aqt import mw, gui_hooks
-from aqt.utils import connect
+from aqt.utils import qconnect
 # import all of the Qt GUI library
 from aqt.qt import *
 
